@@ -20,6 +20,7 @@ router.get("/books", async (req, res) => {
         );
         res.json(rows);
     } catch (error) {
+        console.error(error);
         res.status(500).json({ error: "Failed to fetch books" });
     }
 });
@@ -34,6 +35,7 @@ router.get("/chapters/:bookId", async (req, res) => {
         );
         res.json(rows);
     } catch (error) {
+        console.error(error);
         res.status(500).json({ error: "Failed to fetch chapters" });
     }
 });
@@ -48,6 +50,7 @@ router.get("/verses/:chapterId", async (req, res) => {
         );
         res.json(rows);
     } catch (error) {
+        console.error(error);
         res.status(500).json({ error: "Failed to fetch verses" });
     }
 });
